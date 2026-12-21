@@ -1,8 +1,10 @@
 # TapVision Privacy Policy — Android
 
+> This page has moved: https://meshy-sc.github.io/TapVision/android-xr/privacy/
+
 - **App:** TapVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -166,7 +168,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 ## 10. System Permissions
 
-- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing and Google Play Games Services libraries, used only for purchases and the leaderboards with Google Play.
+- **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`) and network state (`ACCESS_NETWORK_STATE`):** added by the Google Play Billing library, and used only for purchases and the leaderboards with Google Play.
 
 TapVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
 

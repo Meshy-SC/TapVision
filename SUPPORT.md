@@ -1,5 +1,7 @@
 # TapVision Support
 
+> This page has moved: https://meshy-sc.github.io/TapVision/support/
+
 Welcome to TapVision Support. We are here to help you get the most out of your tile puzzle
 experience.
 
@@ -17,38 +19,78 @@ TapVision is available on the following Apple platforms:
 ### Getting Started
 
 **How do I play?**
-Tap tiles to slide them off the board. Each tile moves in its arrow direction.
-Clear all tiles to complete the level. Obstacles like gears, teleporters, hooks,
-and rotation centers add complexity as you progress.
+Tap a tile to send it the way its arrow points. If its path is clear, it slides off the
+board. A tile that runs into another stops against it and stays there; a tile already
+touching the one in its way bounces back, and that tap does not count. Clear every tile to
+complete the level. Undo takes back your last tap; Restart starts the level again. There is
+no timer and no move limit.
 
 **How many levels are there?**
-TapVision features 1,000 puzzles across 10 difficulty worlds: Iron, Bronze, Silver,
-Gold, Platinum, Diamond, Emerald, Master, Grandmaster, and Legend.
+TapVision has 1,000 levels in 10 worlds of 100: Iron, Bronze, Silver, Gold, Platinum,
+Emerald, Diamond, Master, Grandmaster and Legend, from a dozen tiles to boards of 56. Inside
+a world, one more level opens for each level of that world you solve.
+
+**Is there a tutorial?**
+A short guided tutorial runs the first time you play; **How to Play → Replay Tutorial** runs
+it again.
 
 ### Stars & Scoring
 
 **How do I earn 3 stars?**
-Complete a level to earn 3 stars. Stars are awarded upon clearing all tiles from
-the board.
+Every level has a known solution, and its number of taps is the level's par. Clear the board
+in par taps or fewer for three stars, within 20 % over par for two, otherwise one. The Taps
+gauge counts your taps, and your best result on each level counts.
 
 **How does scoring work?**
-Your score increases with each tile you clear. The total score tracks your
-cumulative progress across all levels.
+Each solved level scores 10 points with three stars, 7 with two and 5 with one. Your total is
+the sum of your best result on every level, and each world has its own score.
 
 ### Controls
 
 **iPhone & iPad**
-- Tap a tile to slide it in its arrow direction.
-- If blocked by an obstacle or another tile, the tile bounces back.
+- Tap a tile to send it the way its arrow points.
 
 **Mac**
-- Click a tile to slide it in its arrow direction.
-- If blocked, the tile bounces back to its original position.
+- Click a tile to send it the way its arrow points.
 
 **Apple Vision Pro**
-- Look at a tile to highlight it.
-- Tap to slide the tile.
-- Use the toolbar ornament for navigation, restart, and solution controls.
+- Look at a tile and pinch to send it the way its arrow points.
+- The toolbar below the window holds Previous and Next level, the lightbulb (solution),
+  Buy Solution Credits, Restart and Undo.
+
+### Worlds & Purchases
+
+**What can I play without buying?**
+The first 10 levels of Iron and level 1 of every other world.
+
+**How do I unlock the other levels?**
+Each world can be unlocked with a one-time in-app purchase, or every world at once with the
+All Worlds Bundle. Solution credits come in packs of 1, 5, 10 and 25, and new players start
+with one credit.
+
+**How do I restore my purchases?**
+**Settings → Purchases → Restore Purchases** brings back the worlds you bought with your
+Apple Account. Solution credits are consumable: Restore Purchases does not bring them back.
+
+**A purchase didn't go through, or I want a refund.**
+Purchases are handled by Apple. For refunds or billing questions, use Apple's
+[Report a Problem](https://reportaproblem.apple.com) page.
+
+### Leaderboards
+
+**Where are the leaderboards?**
+The trophy button in the level browser opens the Game Center leaderboards: All Worlds and one
+for each world. Your scores are sent while you are signed in to Game Center.
+
+### Your Progress
+
+**Does my progress sync between devices?**
+Your progress and solution credits are saved on your device and sync through iCloud between
+devices signed in to the same Apple Account.
+
+**How do I start over?**
+**Settings → Reset All Progress** deletes all level completions and scores; purchases and
+solution credits are not affected. Scores already on Game Center stay there.
 
 ### Troubleshooting
 
@@ -63,8 +105,15 @@ cumulative progress across all levels.
 - Verify that Music and Sound Effects are enabled in the in-game Settings.
 
 **A level seems impossible.**
-Every level has a verified solution. Try tapping tiles in a different order.
-You can also use the Solution button in the toolbar to see the correct tile order.
+Every level has a verified solution. Try tapping tiles in a different order. You can also
+select the lightbulb in the toolbar: it plays the level's solution, then starts the level
+again for you to play. The first time on a level it uses one solution credit; playing that
+level's solution again does not use another. Watching it earns no stars. Select the lightbulb
+again while it plays to pause it.
+
+## Privacy
+
+See the [TapVision Privacy Policy](https://meshy-sc.github.io/TapVision/privacy/).
 
 ## Contact Us
 

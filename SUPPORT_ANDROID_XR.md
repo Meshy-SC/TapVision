@@ -1,5 +1,7 @@
 # TapVision Support — Android
 
+> This page has moved: https://meshy-sc.github.io/TapVision/android-xr/support/
+
 TapVision is a tile-tapping puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -33,18 +35,22 @@ On a headset, TapVision opens as a window in your space. Point at a tile with yo
 
 - Purchases go through Google Play, with your Google account.
 - If a purchase was interrupted, TapVision delivers it the next time it starts. You can also choose **Settings → Restore Purchases**, signed in to the Google account that made the purchase.
-- Worlds come back on any device signed in to that account. Solution credits are part of your saved game: credits you have already used are not restored.
+- Worlds come back on any device signed in to that account. Restore Purchases also delivers any credit pack that was paid for but not yet added. Solution credits already added to your balance are part of your saved game: Restore Purchases does not bring them back.
 - Purchases and progress in TapVision on other platforms stay there. Nothing transfers between platforms.
 - For a refund, see Google Play's refund policy: [support.google.com/googleplay/answer/2479637](https://support.google.com/googleplay/answer/2479637).
 
 ## Your progress
 
 - Your progress is saved on your device. If backup is on for your Google account, Android backs it up, and it comes back when you install TapVision again; without backup, uninstalling the app deletes it.
-- **Settings → Reset All Progress** clears solved levels, stars and scores. Purchases and credits stay.
+- **Settings → Reset All Progress** clears solved levels, stars and scores. Purchases and credits stay. Scores already sent to Google Play Games stay there.
+
+## Leaderboards
+
+The trophy button in the level browser opens TapVision's leaderboards on Google Play Games: All Worlds and one for each world. They use your Play Games profile; if you are not signed in, Google offers to sign you in when you open them. Scores are sent while you are signed in, when you solve a level and when the app starts.
 
 ## Privacy
 
-See the [TapVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
+See the [TapVision privacy policy for Android](https://meshy-sc.github.io/TapVision/android-xr/privacy/).
 
 ---
 

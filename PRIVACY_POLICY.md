@@ -1,6 +1,8 @@
 # Privacy Policy for TapVision
 
-**Last Updated:** December 18, 2026
+> This page has moved: https://meshy-sc.github.io/TapVision/privacy/
+
+**Last Updated:** December 21, 2026
 
 ## Overview
 
@@ -19,15 +21,17 @@ no databases, and no access to your information.
 - Location data
 - Usage analytics or tracking
 - Advertising identifiers
-- Any data whatsoever
+- Any other data. The only information that leaves your device goes to Apple (iCloud and Game
+  Center, below) or to us in an email you choose to send.
 
 ## Data Storage
 
 All your data remains entirely under your control:
 
 1. **Locally on your device**: game progress (level completions, stars, scores) and settings.
-2. **In your own iCloud account**: progress syncs between your devices through Apple's
-   iCloud (CloudKit private database). Only your Apple Account can read it; we cannot.
+2. **In your own iCloud account**: your progress, solution credits, the solutions you unlocked
+   and your purchase records sync between your devices through Apple's iCloud (CloudKit
+   private database). Only your Apple Account can read it; we cannot.
 
 We have zero access to your data.
 
@@ -51,21 +55,29 @@ StoreKit for in-app purchases).
 We do not:
 
 - Sell your data
-- Share your data with third parties
+- Share your data with third parties (your leaderboard scores go to Apple's Game Center only
+  while you are signed in to it)
 - Use your data for advertising
 - Track your behavior
 
 ## Children's Privacy
 
 TapVision does not collect personal information from anyone, including children
-under 13. It is suitable for all ages and complies with COPPA and similar
-regulations worldwide.
+under 13. It is rated 4+ on the App Store.
 
 ## Your Rights
 
-We hold no personal data about you. You can delete local data by removing the app,
-iCloud data in Settings › [your name] › iCloud › Manage Storage, and your Game Center
-scores through Apple (Settings › Game Center).
+We hold no personal data about you, apart from emails you send us. You can delete local data by removing the app,
+iCloud data in Settings › [your name] › iCloud › Manage Storage. To stop sending scores, sign out
+of Game Center (Settings › Game Center); scores already sent are held by Apple, and you can
+manage your Game Center data at privacy.apple.com.
+
+## Emails You Send Us
+
+If you use Send Feedback or email us, we receive your email address, your message and
+anything you include. The feedback email's subject line contains the app version, your
+platform, OS version and device model. We use it only to answer you and keep it only while
+we handle your request.
 
 ## Changes to This Policy
 
