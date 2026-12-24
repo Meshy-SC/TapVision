@@ -18,7 +18,7 @@ TapVision is available on the following Apple platforms:
 
 ### Getting Started
 
-Since version 26.0.10 on iPhone and iPad, TapVision is a new game. On Mac and Apple Vision Pro, and in older
+Since version 26.0.11 on iPhone and iPad, TapVision is a new game. On Mac and Apple Vision Pro, and in older
 versions, it is still the game with square tiles: see "The game with square tiles" below.
 
 **How do I play?**
@@ -30,10 +30,9 @@ With no hearts left the level starts again. Restart starts it again at any time.
 timer.
 
 **The game looks different. What happened to the old one?**
-On iPhone and iPad, TapVision is a new game since version 26.0.10, with 1,000 new levels. Mac and Apple Vision Pro
+On iPhone and iPad, TapVision is a new game since version 26.0.11, with 1,000 new levels. Mac and Apple Vision Pro
 get it in a later update. The worlds you bought, your
-solution credits and unlocked solutions are still yours. Stars and scores start again, because
-the levels are new.
+solution credits, unlocked solutions, stars and scores are still yours, although the levels are new.
 
 **How many levels are there?**
 TapVision has 1,000 levels in 10 worlds of 100: Iron, Bronze, Silver, Gold, Platinum,
@@ -67,7 +66,7 @@ the sum of your best result on every level, and each world has its own score.
 
 ### The game with square tiles
 
-This is the game on Mac and Apple Vision Pro, and on iPhone and iPad before version 26.0.10.
+This is the game on Mac and Apple Vision Pro, and on iPhone and iPad before version 26.0.11.
 
 **How do I play it?**
 Tap a tile (click it on a Mac, look at it and pinch on Apple Vision Pro) to send it the way its
