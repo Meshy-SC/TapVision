@@ -2,11 +2,11 @@
 
 > This page has moved: https://meshy-sc.github.io/TapVision/privacy/
 
-**Last Updated:** December 21, 2026
+**Last Updated:** December 24, 2026
 
 ## Overview
 
-TapVision ("the App") is a tile puzzle game developed by Meshy.
+TapVision ("the App") is an arrow puzzle game developed by Meshy.
 We are committed to protecting your privacy and being transparent about how we
 handle your data.
 
@@ -35,6 +35,8 @@ All your data remains entirely under your control:
 
 We have zero access to your data.
 
+**Review prompt.** After several levels won in a row, the App may ask Apple to show its own review prompt. What you enter there goes to Apple and is shown publicly there, under its rules; the App never sees it. To choose the moment, the App keeps on your device only: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when.
+
 ## Game Center Leaderboards
 
 TapVision has Game Center leaderboards: "All Worlds" and one per world. When you are
@@ -60,10 +62,22 @@ We do not:
 - Use your data for advertising
 - Track your behavior
 
+## Your Age Range (iPhone and iPad)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
+
+- **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboards are off and the App never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Children's Privacy
 
 TapVision does not collect personal information from anyone, including children
 under 13. It is rated 4+ on the App Store.
+
+Where iOS tells the App that a player is under 13, the leaderboards and the review prompt are off (see "Your Age Range").
 
 ## Your Rights
 
