@@ -2,7 +2,7 @@
 
 > This page has moved: https://meshy-sc.github.io/TapVision/support/
 
-Welcome to TapVision Support. We are here to help you get the most out of your arrow puzzle
+Welcome to TapVision Support. We are here to help you get the most out of your tile puzzle
 experience.
 
 ## Supported Platforms
@@ -18,26 +18,16 @@ TapVision is available on the following Apple platforms:
 
 ### Getting Started
 
-Since version 26.0.10 on iPhone and iPad, TapVision is a new game. On Mac and Apple Vision Pro, and in older
-versions, it is still the game with square tiles: see "The game with square tiles" below.
-
 **How do I play?**
-Every level is a picture filled with bent arrows. Tap an arrow: if nothing stands in the
-straight line ahead of its head, it leaves the board and its body follows. If another arrow is
-in the way, it comes back and costs one of your three hearts. Trying the same arrow
-again costs nothing until its way has changed. Send every arrow away and the picture lights up.
-With no hearts left the level starts again. Restart starts it again at any time. There is no
-timer.
-
-**The game looks different. What happened to the old one?**
-On iPhone and iPad, TapVision is a new game since version 26.0.10, with 1,000 new levels. Mac and Apple Vision Pro
-get it in a later update. The worlds you bought, your
-solution credits and unlocked solutions are still yours. Stars and scores start again, because
-the levels are new.
+Tap a tile to send it the way its arrow points. If its path is clear, it slides off the
+board. A tile that runs into another stops against it and stays there; a tile already
+touching the one in its way bounces back, and that tap does not count. Clear every tile to
+complete the level. Undo takes back your last tap; Restart starts the level again. There is
+no timer and no move limit.
 
 **How many levels are there?**
 TapVision has 1,000 levels in 10 worlds of 100: Iron, Bronze, Silver, Gold, Platinum,
-Emerald, Diamond, Master, Grandmaster and Legend, from 16 arrows to more than 100. Inside
+Emerald, Diamond, Master, Grandmaster and Legend, from a dozen tiles to boards of 56. Inside
 a world, one more level opens for each level of that world you solve.
 
 **Is there a tutorial?**
@@ -47,8 +37,9 @@ it again.
 ### Stars & Scoring
 
 **How do I earn 3 stars?**
-The hearts you have left are your stars: three hearts, three stars. Your best result on each
-level counts.
+Every level has a known solution, and its number of taps is the level's par. Clear the board
+in par taps or fewer for three stars, within 20 % over par for two, otherwise one. The Taps
+gauge counts your taps, and your best result on each level counts.
 
 **How does scoring work?**
 Each solved level scores 10 points with three stars, 7 with two and 5 with one. Your total is
@@ -57,27 +48,15 @@ the sum of your best result on every level, and each world has its own score.
 ### Controls
 
 **iPhone & iPad**
-- Tap an arrow to send it off the board. The game plays upright and sideways.
-- The bar holds Previous and Next level, the lightbulb (solution), Buy Solution Credits and
-  Restart.
+- Tap a tile to send it the way its arrow points.
 
-**iPhone Duo**
-- Play with the phone closed, open or half folded. The picture stands on one side of the fold
-  and the buttons on the other.
+**Mac**
+- Click a tile to send it the way its arrow points.
 
-### The game with square tiles
-
-This is the game on Mac and Apple Vision Pro, and on iPhone and iPad before version 26.0.10.
-
-**How do I play it?**
-Tap a tile (click it on a Mac, look at it and pinch on Apple Vision Pro) to send it the way its
-arrow points. If its path is clear, it slides off the board. A tile that runs into another stops
-against it and stays there. Clear every tile to complete the level. Undo takes back your last
-tap; Restart starts the level again. There is no timer and no move limit.
-
-**How do its stars work?**
-Every level has a known solution, and its number of taps is the level's par. Clear the board in
-par taps or fewer for three stars, within 20 % over par for two, otherwise one.
+**Apple Vision Pro**
+- Look at a tile and pinch to send it the way its arrow points.
+- The toolbar below the window holds Previous and Next level, the lightbulb (solution),
+  Buy Solution Credits, Restart and Undo.
 
 ### Worlds & Purchases
 
@@ -126,8 +105,7 @@ solution credits are not affected. Scores already on Game Center stay there.
 - Verify that Music and Sound Effects are enabled in the in-game Settings.
 
 **A level seems impossible.**
-Every level has a verified solution. In the arrow game, look for arrows at the outer edge first, and follow
-each one's way right across the board. You can also
+Every level has a verified solution. Try tapping tiles in a different order. You can also
 select the lightbulb in the toolbar: it plays the level's solution, then starts the level
 again for you to play. The first time on a level it uses one solution credit; playing that
 level's solution again does not use another. Watching it earns no stars. Select the lightbulb

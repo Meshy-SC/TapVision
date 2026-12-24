@@ -1,6 +1,6 @@
 # TapVision
 
-Support and privacy pages for TapVision, an arrow puzzle game by Meshy SC.
+Support and privacy pages for TapVision, a tile-tapping puzzle game by Meshy SC.
 
 ## Web pages (GitHub Pages, from `docs/`)
 
