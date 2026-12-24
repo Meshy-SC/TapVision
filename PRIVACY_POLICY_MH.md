@@ -4,7 +4,7 @@
 
 - **App:** TapVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 21, 2026
+- **Last updated:** December 24, 2026
 
 ---
 
@@ -41,7 +41,7 @@ This policy covers TapVision on Meta Quest headsets running Meta Horizon OS (Met
 - **What it is:** the number Meta uses to identify your Meta account inside TapVision. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
 - **How it is processed:** TapVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the prices of its add-ons, opens Meta's checkout, checks your purchases, or marks a credit pack as delivered. Meta uses it to find and record your purchases for your Meta account.
 - **Leaderboards:** TapVision also processes your user ID when it sends your scores: Meta records them under your user ID. When you open the leaderboards, the app compares your user ID with the IDs on the board to highlight your own row.
-- **What it is used for:** only for in-app purchases, the leaderboards (section 2.4) and the ownership check (section 2.3). It is not used for advertising, profiling or anything else, and it is not shown in the app.
+- **What it is used for:** only for in-app purchases (section 2.2) and the leaderboards (section 2.4). It is not used for advertising, profiling or anything else, and it is not shown in the app.
 
 ### 2.2 Your TapVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 
