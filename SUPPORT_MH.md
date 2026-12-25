@@ -2,27 +2,28 @@
 
 > This page has moved: https://meshy-sc.github.io/TapVision/meta-quest/support/
 
-TapVision is a tile-tapping puzzle game for Meta Quest, published by Meshy.
+TapVision is an arrow puzzle game for Meta Quest, published by Meshy.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Supported devices
 
-Meta Quest 2, Meta Quest Pro, Meta Quest 3 and Meta Quest 3S. TapVision opens as a window (panel) in your headset.
+Meta Quest 2, Meta Quest Pro, Meta Quest 3 and Meta Quest 3S. TapVision is a window (panel) in your headset.
 
 ## Playing
 
-- **The goal:** clear every tile off the board.
-- **Tap:** point at a tile and press the trigger (or pinch). Each tile travels only the way its arrow points. If its path is clear, it flies off the board.
-- **Blockers:** a tile that runs into another stops against it and stays there; a tile already touching the one in its way bounces back, and that tap does not count. Finding the order that clears the board is the puzzle.
-- **Stars and score:** every level has a known solution, and its number of taps is the level's par. Clearing the board in par taps or fewer earns three stars (10 points), within 20 % over par two stars (7 points), otherwise one star (5 points). The Taps gauge counts your taps. Your best result on each level counts.
-- **Undo** takes back your last tap; **Restart** starts the level again. There is no timer and no move limit.
-- **Stuck?** The lightbulb plays the solution, tapping the tiles in the right order, then starts the level again for you to play. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars. Select the lightbulb again while it plays to pause it.
+- **The goal:** every level is a picture filled with bent arrows. Send them all off the board and the picture lights up.
+- **Tap:** point at an arrow and press the trigger (or pinch). If nothing stands in the straight line ahead of its head, it leaves the board and its body follows.
+- **Hearts:** if another arrow stands in its way, the arrow comes back and costs one of your three hearts. Trying the same arrow again costs nothing until its way has changed. With no hearts left the level starts again.
+- **Stars and score:** the hearts you have left are your stars: three stars (10 points), two (7 points) or one (5 points). Your best result on each level counts.
+- **Restart** starts the level again at any time. There is no timer.
+- **Stuck?** The lightbulb plays the solution, sending the arrows off in the right order, then starts the level again for you to play. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars. Select the lightbulb again while it plays to pause it.
+- **Since version 26.0.11** TapVision is a new game with 1,000 new levels. The worlds you bought, your solution credits, unlocked solutions, stars and scores are still yours, although the levels are new.
 - A short guided tutorial runs the first time you open the game; **How to Play → Replay Tutorial** runs it again.
 - Controllers and hands both work. Controller B or Y (Back) closes a window, then leaves the level.
 
 ## Worlds
 
-- Ten worlds of 100 levels: Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster and Legend, from a dozen tiles to boards of 56.
+- Ten worlds of 100 levels: Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster and Legend, from 16 arrows to more than 100.
 - The first 10 levels of Iron and level 1 of every other world are free. Each world can be unlocked with a one-time purchase, or every world at once with the All Worlds Bundle.
 - Inside a world, levels open as you solve them: one more level opens for each level of that world you have solved.
 

@@ -4,7 +4,7 @@
 
 - **App:** TapVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 24, 2026
+- **Last updated:** December 25, 2026
 
 ---
 
@@ -26,7 +26,7 @@ Any user can ask us to delete their data at any time, free of charge. Section 7 
 
 ## 1. Who We Are
 
-TapVision ("the app") is a tile-tapping puzzle game published on the Meta Horizon Store by **Meshy**. The person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France.
+TapVision ("the app") is an arrow puzzle game published on the Meta Horizon Store by **Meshy**. The person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France.
 
 Contact: **davinci.dalhi@gmail.com**
 
@@ -72,7 +72,7 @@ TapVision has eleven leaderboards: **All Worlds** (your total score) and one for
 
 ### 2.5 Controllers and hands
 
-TapVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can tap tiles and press buttons. This input is used only while you play.
+TapVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can tap arrows and press buttons. This input is used only while you play.
 
 ### 2.6 Emails you send us
 
@@ -90,6 +90,9 @@ To keep your game going, the app stores the following in its private storage on 
 - The worlds you own, as last confirmed by Meta, so that they open without a connection
 - Your music and sound settings
 - The identifiers of the credit packs already delivered, so that a pack is never added twice
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several levels won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored when you install TapVision again, on the same headset or another one. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
@@ -175,6 +178,7 @@ The game itself plays offline. The app uses the network only through Meta Horizo
 ## 10. System Permissions
 
 - **Internet (`INTERNET`):** used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the leaderboards and the ownership check.
+
 
 TapVision requests no other system permission.
 
