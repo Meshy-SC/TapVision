@@ -2,7 +2,7 @@
 
 > This page has moved: https://meshy-sc.github.io/TapVision/android-xr/support/
 
-TapVision is a tile-tapping puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
+TapVision is an arrow puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Supported devices
@@ -11,23 +11,26 @@ Android phones and tablets running Android 10 or later (64-bit), and Android XR 
 
 ## Playing
 
-On a phone or tablet, TapVision fills the screen and turns with the device, in portrait or landscape. Tap the tiles. Swipe in from the edge of the screen only to show the system bars.
+On a phone or tablet, TapVision fills the screen and turns with the device, in portrait or landscape. Tap the arrows. Swipe in from the edge of the screen only to show the system bars.
 
-On a headset, TapVision opens as a window in your space. Point at a tile with your hand (or look at it, or use a controller) and pinch.
+On a headset, TapVision opens as a window in your space. Point at an arrow with your hand (or look at it, or use a controller) and pinch.
 
-- **The goal:** clear every tile off the board.
+When a level opens, its arrows stand in your room in front of the controls. The cube button puts them back in the window, or out into the room again.
 
-- **Tap a tile** (on a headset, pinch it): each tile travels only the way its arrow points. If its path is clear, it slides off the board.
-- **Blockers:** a tile that runs into another stops against it and stays there; a tile already touching the one in its way bounces back, and that tap does not count. Finding the order that clears the board is the puzzle.
-- **Stars and score:** every level has a known solution, and its number of taps is the level's par. Clearing the board in par taps or fewer earns three stars (10 points), within 20 % over par two stars (7 points), otherwise one star (5 points). The Taps gauge counts your taps. Your best result on each level counts.
-- **Undo** takes back your last tap; **Restart** starts the level again. There is no timer and no move limit.
-- **Stuck?** The lightbulb plays the solution, tapping the tiles in the right order, then starts the level again for you to play. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars. Tap the lightbulb again while it plays to pause it.
+- **The goal:** every level is a picture filled with bent arrows. Send them all off the board and the picture lights up.
+
+- **Tap an arrow** (on a headset, pinch it): if nothing stands in the straight line ahead of its head, it leaves the board and its body follows.
+- **Hearts:** if another arrow stands in its way, the arrow comes back and costs one of your three hearts. Trying the same arrow again costs nothing until its way has changed. With no hearts left the level starts again.
+- **Stars and score:** the hearts you have left are your stars: three stars (10 points), two (7 points) or one (5 points). Your best result on each level counts.
+- **Restart** starts the level again at any time. There is no timer.
+- **Stuck?** The lightbulb plays the solution, sending the arrows off in the right order, then starts the level again for you to play. The first time on a level it uses one solution credit; replays of that level are free. Watching it earns no stars. Tap the lightbulb again while it plays to pause it.
+- **Since version 26.0.10** TapVision is a new game with 1,000 new levels. The worlds you bought, your solution credits, unlocked solutions, stars and scores are still yours, although the levels are new.
 - A short guided tutorial runs the first time you open the game; **How to Play → Replay Tutorial** runs it again.
 - **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
-- Ten worlds of 100 levels: Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster and Legend, from a dozen tiles to boards of 56.
+- Ten worlds of 100 levels: Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster and Legend, from 16 arrows to more than 100.
 - The first 10 levels of Iron and level 1 of every other world are free. Each world can be unlocked with a one-time purchase, or every world at once with the All Worlds Bundle.
 - Inside a world, levels open as you solve them: one more level opens for each level of that world you have solved.
 

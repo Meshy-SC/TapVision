@@ -18,8 +18,8 @@ TapVision is available on the following Apple platforms:
 
 ### Getting Started
 
-Since version 26.0.11 on iPhone and iPad, TapVision is a new game. On Mac and Apple Vision Pro, and in older
-versions, it is still the game with square tiles: see "The game with square tiles" below.
+Since version 26.0.11 (26.0.12 on Apple Vision Pro), TapVision is a new game. Older versions are the game with
+square tiles: see "The game with square tiles" below.
 
 **How do I play?**
 Every level is a picture filled with bent arrows. Tap an arrow: if nothing stands in the
@@ -30,8 +30,7 @@ With no hearts left the level starts again. Restart starts it again at any time.
 timer.
 
 **The game looks different. What happened to the old one?**
-On iPhone and iPad, TapVision is a new game since version 26.0.11, with 1,000 new levels. Mac and Apple Vision Pro
-get it in a later update. The worlds you bought, your
+TapVision is a new game since version 26.0.11 (26.0.12 on Apple Vision Pro), with 1,000 new levels. The worlds you bought, your
 solution credits, unlocked solutions, stars and scores are still yours, although the levels are new.
 
 **How many levels are there?**
@@ -60,13 +59,19 @@ the sum of your best result on every level, and each world has its own score.
 - The bar holds Previous and Next level, the lightbulb (solution), Buy Solution Credits and
   Restart.
 
+**Mac**
+- Click an arrow to send it off the board. The same buttons are in the toolbar.
+
+**Apple Vision Pro**
+- The arrows stand in your room. Look at an arrow and pinch to send it away. The buttons are in the bar under the picture.
+
 **iPhone Duo**
 - Play with the phone closed, open or half folded. The picture stands on one side of the fold
   and the buttons on the other.
 
 ### The game with square tiles
 
-This is the game on Mac and Apple Vision Pro, and on iPhone and iPad before version 26.0.11.
+This is the game before version 26.0.11 (before 26.0.12 on Apple Vision Pro).
 
 **How do I play it?**
 Tap a tile (click it on a Mac, look at it and pinch on Apple Vision Pro) to send it the way its
